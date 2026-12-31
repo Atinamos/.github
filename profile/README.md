@@ -1,39 +1,44 @@
-# Atinamos
-
-### Intelligent engineering. Trusted automation.
-
 ![Atinamos Labs - AI Engineering, Intelligent Automation and Trusted Infrastructure](atinamos-banner.png)
 
+# Intelligent engineering. Trusted automation.
 
-Atinamos is an independent technology initiative developing intelligent software, AI-assisted engineering systems and secure automation infrastructure.
+Atinamos Labs is an independent technology initiative developing AI-assisted engineering systems, intelligent automation and secure software infrastructure.
 
-Our mission is to make software development more intelligent, reliable and accountable — combining artificial intelligence with human oversight.
+We combine artificial intelligence with human authority, independent verification and accountable engineering practices.
 
 ## The Atinamos Ecosystem
 
 | Platform | Purpose |
 |---|---|
-| **Aether** | Intelligent connectivity and infrastructure orchestration |
-| **Orion** | Automated software verification and engineering assurance |
-| **Olympus** | Centralised project management and engineering coordination |
-| **Helios** | Controlled software deployment and release management |
+| **Forge** | Source control and repository management |
+| **Aether** | AI connectivity and engineering orchestration |
+| **Orion** | Automated testing and engineering verification |
+| **Olympus** | Centralised project management and coordination |
+| **Helios** | Controlled deployment and release management |
+| **Atlas** | Independent engineering oversight and assurance |
+
+## Featured Projects
+
+### [Agent Verification Research](https://github.com/Atinamos/agent-verification-research)
+Research, evidence schemas and independent verification of AI-agent services.
+
+### [WebMCP Challenge](https://github.com/Atinamos/atinamos-webmcp-challenge)
+Browser-native AI agent integration with explicit human-controlled payment approval.
 
 ## Our Engineering Principles
 
 - Security by design
-- Human-controlled decision making
+- Human authority
 - Independent verification
-- Traceable engineering processes
+- Evidence-driven engineering
 - Responsible AI integration
-- Continuous improvement
+- Traceable decisions
 
-## What We're Building
+## Research & Development
 
-An integrated engineering ecosystem that connects artificial intelligence, software development, testing and deployment — without compromising accountability or control.
+We are actively developing an integrated engineering ecosystem connecting AI, software development, testing, verification and deployment.
 
-## Public Engineering
-
-This organisation will showcase selected projects, technical documentation, engineering insights and future open-source releases.
+Selected research, technical documentation and open-source projects will be published here.
 
 ## Connect With Us
 
@@ -41,5 +46,4 @@ This organisation will showcase selected projects, technical documentation, engi
 
 ---
 
-**Atinamos — Engineering intelligence into every layer.**
-
+**Atinamos Labs | Engineering intelligence into every layer.**
