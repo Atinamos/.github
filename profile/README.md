@@ -8,6 +8,10 @@ We combine artificial intelligence with human authority, independent verificatio
 
 ## The Atinamos Ecosystem
 
+![Atinamos ecosystem architecture showing human authority, Olympus, Aether, Forge, Orion, Helios and independent Atlas oversight](atinamos-ecosystem.png)
+
+
+
 | Platform | Purpose |
 |---|---|
 | **Forge** | Source control and repository management |
