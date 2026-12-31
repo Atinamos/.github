@@ -2,6 +2,9 @@
 
 ### Intelligent engineering. Trusted automation.
 
+![Atinamos Labs - AI Engineering, Intelligent Automation and Trusted Infrastructure](atinamos-banner.png)
+
+
 Atinamos is an independent technology initiative developing intelligent software, AI-assisted engineering systems and secure automation infrastructure.
 
 Our mission is to make software development more intelligent, reliable and accountable — combining artificial intelligence with human oversight.
